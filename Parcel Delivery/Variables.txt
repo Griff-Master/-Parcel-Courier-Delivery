@@ -1,0 +1,43 @@
+﻿'Customer Variables
+Dim customerID As String
+Dim customerName As String
+Dim phoneNumber As String
+Dim email As String
+Dim customerAddress As String
+
+'Parcel Variables
+Dim parcelID As String
+Dim trackingNumber As String
+Dim parcelDescription As String
+Dim parcelWeight As Decimal
+Dim parcelType As String
+Dim parcelStatus As String
+Dim bookingDate As Date
+
+'Delivery Variables
+Dim senderName As String
+Dim senderPhone As String
+Dim receiverName As String
+Dim receiverPhone As String
+Dim pickupLocation As String
+Dim destination As String
+Dim distance As Double
+Dim estimatedDeliveryDate As Date
+
+'Pricing Variables
+Dim weightRate As Decimal
+Dim distanceRate As Decimal
+Dim weightCharge As Decimal
+Dim distanceCharge As Decimal
+Dim totalCost As Decimal
+Dim amountPaid As Decimal
+Dim balance As Decimal
+
+'Payment Variables
+Dim paymentMethod As String
+Dim paymentStatus As String
+
+'Employee Variables
+Dim employeeID As String
+Dim employeeName As String
+Dim employeeRole As String

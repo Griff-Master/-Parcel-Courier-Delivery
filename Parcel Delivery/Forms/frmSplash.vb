@@ -120,8 +120,10 @@ Public Class frmSplash
             Await Task.Delay(1800)
 
             ' Open the login form
-            ' Temporarily remain on the splash screen
-            ' until frmLogin is integrated.
+            Dim loginForm As New frmLogin()
+            loginForm.Show()
+            'Hide the splash screen
+            Me.Hide()
 
         Catch ex As Exception
 
